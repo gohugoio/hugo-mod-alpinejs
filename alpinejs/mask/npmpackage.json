@@ -1,9 +1,9 @@
 {
   "name": "@alpinejs/mask",
-  "version": "v3.17.5",
+  "version": "v3.17.6",
   "dependencies": null,
   "dist": {
-    "shasum": "d340605b244a0bfeb46b7e3b6d4577eba84b20bc",
-    "tarball": "https://registry.npmjs.org/@alpinejs/mask/-/mask-3.17.5.tgz"
+    "shasum": "8c2ec7fa588608c35205c3c668112737fe3cf67f",
+    "tarball": "https://registry.npmjs.org/@alpinejs/mask/-/mask-3.17.6.tgz"
   }
 }

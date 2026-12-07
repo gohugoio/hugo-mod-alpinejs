@@ -1,9 +1,9 @@
 {
   "name": "@alpinejs/collapse",
-  "version": "v3.17.5",
+  "version": "v3.17.6",
   "dependencies": null,
   "dist": {
-    "shasum": "b70356123048ba1399092b37d15a90c8031593f4",
-    "tarball": "https://registry.npmjs.org/@alpinejs/collapse/-/collapse-3.17.5.tgz"
+    "shasum": "3891f475a5de37929dfd75eba866b5cd08d9d28b",
+    "tarball": "https://registry.npmjs.org/@alpinejs/collapse/-/collapse-3.17.6.tgz"
   }
 }

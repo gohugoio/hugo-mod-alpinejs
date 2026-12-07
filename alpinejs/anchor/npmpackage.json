@@ -1,6 +1,6 @@
 {
   "name": "@alpinejs/anchor",
-  "version": "v3.17.5",
+  "version": "v3.17.6",
   "dependencies": [
     {
       "Name": "@floating-ui/dom",
@@ -8,7 +8,7 @@
     }
   ],
   "dist": {
-    "shasum": "7f4986ba2a5f9c2a3fd3332f34f66a7bf040ec41",
-    "tarball": "https://registry.npmjs.org/@alpinejs/anchor/-/anchor-3.17.5.tgz"
+    "shasum": "52a808ad059a858a21947b9b00726963f976f526",
+    "tarball": "https://registry.npmjs.org/@alpinejs/anchor/-/anchor-3.17.6.tgz"
   }
 }
