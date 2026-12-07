@@ -1,6 +1,6 @@
 {
   "name": "@alpinejs/focus",
-  "version": "v3.17.5",
+  "version": "v3.17.6",
   "dependencies": [
     {
       "Name": "focus-trap",
@@ -12,7 +12,7 @@
     }
   ],
   "dist": {
-    "shasum": "039bc0bb9988408746c2784122b09c6b17d1df38",
-    "tarball": "https://registry.npmjs.org/@alpinejs/focus/-/focus-3.17.5.tgz"
+    "shasum": "5463845ae018ab5e24b5b1c94664647a8b6942cf",
+    "tarball": "https://registry.npmjs.org/@alpinejs/focus/-/focus-3.17.6.tgz"
   }
 }

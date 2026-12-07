@@ -1,9 +1,9 @@
 {
   "name": "@alpinejs/intersect",
-  "version": "v3.17.5",
+  "version": "v3.17.6",
   "dependencies": null,
   "dist": {
-    "shasum": "febca8ed5ef0f8b895ed38e397c85b55e31cf829",
-    "tarball": "https://registry.npmjs.org/@alpinejs/intersect/-/intersect-3.17.5.tgz"
+    "shasum": "4484d21e0967b2fc2ff2783cdc82322d63efccb6",
+    "tarball": "https://registry.npmjs.org/@alpinejs/intersect/-/intersect-3.17.6.tgz"
   }
 }

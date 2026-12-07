@@ -1,6 +1,6 @@
 {
   "name": "alpinejs",
-  "version": "v3.17.5",
+  "version": "v3.17.6",
   "dependencies": [
     {
       "Name": "@vue/reactivity",
@@ -8,7 +8,7 @@
     }
   ],
   "dist": {
-    "shasum": "85027affeb3a9b8030e82cc1ca4c09ac9f5c1687",
-    "tarball": "https://registry.npmjs.org/alpinejs/-/alpinejs-3.17.5.tgz"
+    "shasum": "7a746f3df4944625cb61f5e28657178eeb17a23e",
+    "tarball": "https://registry.npmjs.org/alpinejs/-/alpinejs-3.17.6.tgz"
   }
 }
